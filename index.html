@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 - Interactive JS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard">
+        <header>
+            <h1>Internship Dashboard</h1>
+            <p>Level 1 - Task 2 Components</p>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Magic Button</h3>
+                <p>Changes color on every click</p>
+                <button id="colorBtn">Change My Style</button>
+            </div>
+
+            <div class="card">
+                <h3>Quick Adder</h3>
+                <div class="calc-inputs">
+                    <input type="number" id="num1" placeholder="Num 1">
+                    <span class="plus">+</span>
+                    <input type="number" id="num2" placeholder="Num 2">
+                </div>
+                <button id="addBtn">Calculate</button>
+                <div class="result-box">
+                    Result: <span id="result">0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
